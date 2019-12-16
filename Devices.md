@@ -20,10 +20,10 @@ Currently you can use the following devices:
 You can have all the devices listed in your version of eBlock or select only those you want to work with.
 
 ### Intructions
-1. Go to your /eBlock/resource/devices directory 
+1. Go to your **/eBlock/resource/devices** directory 
 2. Delete those devices you don't want to appear in eBlock
 
 
-**WARNING!**  Please don't delete _basic_ device,  is the main device that others device can override
+**WARNING!**  Please don't delete __base__ device,  is the main device that others device can override
 
 
